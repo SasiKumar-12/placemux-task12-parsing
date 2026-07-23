@@ -1,0 +1,4 @@
+John Doe
+Experienced software engineer skilled in Python, SQL, React, and AWS.
+Familiar with Docker, Git, and Agile methodologies.
+Strong communication and leadership skills.

@@ -1,0 +1,3 @@
+We are hiring a Software Engineer with strong skills in Python, SQL, Docker,
+Kubernetes, and AWS. Experience with React and REST API design preferred.
+Familiarity with Agile practices and strong communication skills required.
